@@ -11,4 +11,4 @@
 | Alla                  | Utvecklingsansvarig                             |
 ---------------------------------------------------------------------------
 
-* Test
+*** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan][Projektplan]]
