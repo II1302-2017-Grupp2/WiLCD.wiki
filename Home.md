@@ -1,6 +1,6 @@
 ## Welcome to the WiLCD wiki!
 
-- **Projektplanering** (_Sebastian Heimlén_)[Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan)
+- **Projektplanering** (_Sebastian Heimlén_) [Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan)
 - **Vision** (_Henrik Björklund_) [Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Vision)
 - **Krav** (_Henrik Björklund_) [Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Krav)
 - **Arkitektur** (_Teo Klestrup Röijezon_) [Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Arkitektur)
