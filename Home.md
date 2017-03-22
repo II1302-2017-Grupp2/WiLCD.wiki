@@ -1,7 +1,7 @@
 ## Welcome to the WiLCD wiki!
 
 - **Projektplanering** (_Sebastian Heimlén_)
-- **Vision** (_Henrik Björklund_)
+- **Vision** (_Henrik Björklund_) [Länk](https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Vision)
 - **Krav** (_Henrik Björklund_)
 - **Arkitektur** (_Teo Klestrup Röijezon_)
 - **Design-Utveckling-Implementation-Drift** (_Yobart Amino_)
