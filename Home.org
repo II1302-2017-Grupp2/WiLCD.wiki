@@ -10,3 +10,5 @@
 | Sebastian Heimlén     | Projektledare, etik och hållbarhet/jämställdhet |
 | Alla                  | Utvecklingsansvarig                             |
 ---------------------------------------------------------------------------
+
+* Test
