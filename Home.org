@@ -11,4 +11,4 @@
 | Alla                  | Utvecklingsansvarig                             |
 ---------------------------------------------------------------------------
 
-*** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Vision][Vision]] *** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan][Projektplan]]  *** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Arkitektur][Arkitektur]]  *** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Kravspecifikation][Kravspecifikation]]
+*** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Vision][Vision]] | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan][Projektplan]] | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Arkitektur][Arkitektur]]  | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Kravspecifikation][Kravspecifikation]]
