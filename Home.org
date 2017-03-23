@@ -2,13 +2,13 @@
 
 ** Ansvarsfördelning
 
-| Person                | Ansvar                                          |
-|-----------------------+-------------------------------------------------|
-| Teo Klestrup Röijezon | Arkitekt                                        |
-| Henrik Björklund      | Kund-/kravansvarig, arbetsmiljö                 |
-| Yobart Amino          | Testansvarig                                    |
-| Sebastian Heimlén     | Projektledare, etik och hållbarhet/jämställdhet |
-| Alla                  | Utvecklingsansvarig                             |
+| Person                | Ansvar                                            |
+|-----------------------+---------------------------------------------------|
+| Teo Klestrup Röijezon | Arkitekt, Utvecklingsansvarig                     |
+| Henrik Björklund      | Kund-/kravansvarig, arbetsmiljö, shoppingansvarig |
+| Yobart Amino          | Testansvarig                                      |
+| Sebastian Heimlén     | Projektledare, etik och hållbarhet/jämställdhet   |
+
 ---------------------------------------------------------------------------
 
 *** [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Vision][Vision]] | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Projektplan][Projektplan]] | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Arkitektur][Arkitektur]]  | [[https://github.com/II1302-2017-Grupp2/WiLCD/wiki/Kravspecifikation][Kravspecifikation]]
