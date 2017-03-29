@@ -9,8 +9,6 @@
 | Yobart Amino          | Testansvarig                                      |
 | Sebastian Heimlén     | Projektledare, etik och hållbarhet/jämställdhet   |
 
----------------------------------------------------------------------------
-
 ** Inloggningsuppgifter Pi
 
 Se [[https://kth.instructure.com/groups/6415/pages/losenord-etc][Canvas]].
