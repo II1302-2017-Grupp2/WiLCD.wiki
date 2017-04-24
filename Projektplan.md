@@ -1,3 +1,0 @@
-Projektplan
-
-Projektdefinition
