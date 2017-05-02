@@ -1,1 +1,1 @@
-[[WiLCD/docs/Tavla/Helhet_vision.pdf][Vision]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/Helhet_vision.pdf][Vision]]
