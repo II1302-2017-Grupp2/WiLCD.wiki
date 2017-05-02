@@ -1,2 +1,3 @@
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/VisionsDok.pdf][Visionen]]\n
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/VisionsDok.pdf][Visionen]]
+
 [[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/Helhet_vision.pdf][Översikt av produkten]]
