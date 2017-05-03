@@ -1,1 +1,1 @@
-[[][Kravspecifikation]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Rapporter%20och%20def/Krav.docx][Kravspecifikation]]
