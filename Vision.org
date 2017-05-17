@@ -1,4 +1,4 @@
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Rapporter%20och%20def/Vision.docx][Visionen]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Rapporter%20och%20def/Vision.org][Visionen]]
 
 [[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/VisionsDok.pdf][Illustrerad vision]]
 
