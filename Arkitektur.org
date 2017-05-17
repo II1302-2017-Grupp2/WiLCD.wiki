@@ -1,3 +1,3 @@
-[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/docs/Tavla/Arkitektur.png]]
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Arkitektur/Webbsida%20UML.svg]]
-[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/docs/Arkitektur/MCU%20JSP.jsp.gif]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Tavla/Arkitektur.png]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Arkitektur/Webbsida%20UML.svg]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Arkitektur/MCU%20JSP.jsp.gif]]
