@@ -1,5 +1,5 @@
 [[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Rapporter%20och%20def/Vision.org][Visionen]]
 
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/VisionsDok.pdf][Illustrerad vision]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Tavla/VisionsDok.pdf][Illustrerad vision]]
 
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Tavla/Helhet_vision.pdf][Översikt av produkten]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Tavla/Helhet_vision.pdf][Översikt av produkten]]
