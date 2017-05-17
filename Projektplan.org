@@ -1,3 +1,3 @@
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Rapporter%20och%20def/GANTT.ods][Projektplan]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Rapporter%20och%20def/GANTT.ods][Projektplan]]
 
-[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/docs/Rapporter%20och%20def/Projektdefinition_Grupp2.org][Projektdefinition]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Rapporter%20och%20def/Projektdefinition_Grupp2.org][Projektdefinition]]
