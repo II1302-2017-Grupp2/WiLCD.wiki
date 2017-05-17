@@ -1,3 +1,11 @@
+* Övergripande projektarkitektur
+
 [[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Tavla/Arkitektur.png]]
+
+* Arkitektur för webbgränssnittet
+
 [[https://github.com/II1302-2017-Grupp2/WiLCD/blob/master/Dokument/Arkitektur/Webbsida%20UML.png]]
+
+* Arkitektur för MCU-programmet
+
 [[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Arkitektur/MCU%20JSP.jsp.gif]]
