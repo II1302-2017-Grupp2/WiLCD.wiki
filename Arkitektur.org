@@ -1,6 +1,6 @@
 * Övergripande projektarkitektur
 
-[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Tavla/Arkitektur.png]]
+[[https://github.com/II1302-2017-Grupp2/WiLCD/raw/master/Dokument/Arkitektur/Arkitektur.png]]
 
 * Arkitektur för webbgränssnittet
 
